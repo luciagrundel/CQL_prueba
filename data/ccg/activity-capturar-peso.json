@@ -1,0 +1,19 @@
+{
+  "resourceType": "ActivityDefinition",
+  "id": "ccg-capturar-peso",
+  "url": "http://example.org/fhir/ActivityDefinition/ccg-capturar-peso",
+  "version": "0.1.0",
+  "name": "CCGActividadCapturarPeso",
+  "title": "Capturar peso corporal",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-26",
+  "publisher": "Laboratorio CQL local",
+  "description": "Captura manual simulada; resulta en Observation final LOINC 29463-7, cantidad positiva UCUM kg. No implementa el perfil questionnaire-task completo.",
+  "kind": "Task",
+  "intent": "proposal",
+  "code": {"coding": [{"system": "http://hl7.org/fhir/uv/cpg/CodeSystem/cpg-activity-type-cs", "code": "collect-information"}]},
+  "dynamicValue": [
+    {"path": "instantiatesUri", "expression": {"language": "text/fhirpath", "expression": "'http://example.org/fhir/PlanDefinition/ccg-card-peso|0.1.0'"}}
+  ]
+}

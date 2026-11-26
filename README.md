@@ -1,5 +1,21 @@
 # Aprender CQL dentro de HAPI FHIR
 
+## Piloto CCG: Folder, CARD y captura de peso
+
+El nuevo [modulo CCG](CCG/README.md) implementa Folder -> CARD ->
+ActivityDefinition -> Task y un Performer PowerShell que envia contexto FHIR,
+simula completar o rechazar la propuesta y vuelve a evaluar. Usa pacientes
+ficticios independientes y verifica siete escenarios en HAPI.
+
+```powershell
+docker compose up -d
+powershell -ExecutionPolicy Bypass -File .\scripts\demo-ccg.ps1
+```
+
+Requests, respuestas y verificacion en `output/ccg/`. Es un piloto del modelo CCG;
+no declara conformidad completa IHE. Ver alcance, paquete local y limitaciones
+en la documentacion del modulo.
+
 ## Measure: cobertura de registro de peso en adultos
 
 El indicador didactico nuevo usa `cql/CoberturaPesoAdultos.cql`, empaquetado en

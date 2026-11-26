@@ -1,0 +1,21 @@
+{
+  "resourceType": "PlanDefinition",
+  "id": "ccg-card-peso",
+  "url": "http://example.org/fhir/PlanDefinition/ccg-card-peso",
+  "version": "0.1.0",
+  "name": "CCGCapturarPeso",
+  "title": "Capturar peso faltante",
+  "status": "draft",
+  "experimental": true,
+  "date": "2026-11-26",
+  "publisher": "Laboratorio CQL local",
+  "type": {"coding": [{"system": "http://terminology.hl7.org/CodeSystem/plan-definition-type", "code": "eca-rule"}]},
+  "library": ["http://example.org/fhir/Library/RegistroPesoCCG|0.1.0"],
+  "action": [{
+    "id": "capturar-peso",
+    "title": "Registrar y confirmar el peso",
+    "description": "Ejemplo: adulto sin peso final positivo en kg en 2025; registrar Observation o rechazo durante el encuentro.",
+    "condition": [{"kind": "applicability", "expression": {"language": "text/cql-identifier", "expression": "RequiereCapturarPeso"}}],
+    "definitionCanonical": "http://example.org/fhir/ActivityDefinition/ccg-capturar-peso|0.1.0"
+  }]
+}

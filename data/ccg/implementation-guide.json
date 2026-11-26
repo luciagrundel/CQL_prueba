@@ -1,0 +1,23 @@
+{
+  "resourceType": "ImplementationGuide",
+  "id": "ccg-registro-peso",
+  "url": "http://example.org/fhir/ImplementationGuide/ccg-registro-peso",
+  "version": "0.1.0",
+  "name": "CCGRegistroPesoPiloto",
+  "title": "Piloto local de registro de peso con Folder y CARD",
+  "status": "draft",
+  "experimental": true,
+  "publisher": "Laboratorio CQL local",
+  "description": "Paquete didactico FHIR R4. No declara conformidad completa IHE CCG ni implementa QRPH-61/62/63.",
+  "packageId": "local.ccg.registro-peso",
+  "license": "CC0-1.0",
+  "fhirVersion": ["4.0.1"],
+  "definition": {
+    "resource": [
+      {"reference": {"reference": "PlanDefinition/ccg-folder-peso"}, "name": "Folder", "isExampleBoolean": false},
+      {"reference": {"reference": "PlanDefinition/ccg-card-peso"}, "name": "CARD", "isExampleBoolean": false},
+      {"reference": {"reference": "ActivityDefinition/ccg-capturar-peso"}, "name": "Actividad", "isExampleBoolean": false},
+      {"reference": {"reference": "Library/ccg-registro-peso"}, "name": "Logica CQL", "isExampleBoolean": false}
+    ]
+  }
+}
